@@ -1,0 +1,29 @@
+[
+  {
+    "BookId": "badbdd96-0670-4173-9c48-5134df1fe0af",
+    "Title": "O\u0027tkan kunlar",
+    "Author": "Abdulla Qodiriy",
+    "Year": 1926,
+    "Price": 50000,
+    "CreatedAt": "2026-12-12T09:56:06.5219139+05:00",
+    "UpdatedAt": "2026-12-12T09:56:06.5220255+05:00"
+  },
+  {
+    "BookId": "3bde4d92-32c1-49bf-be79-6a129da5a4e0",
+    "Title": "harry potter",
+    "Author": "Dilmurat",
+    "Year": 2026,
+    "Price": 99999,
+    "CreatedAt": "2026-12-12T09:56:47.3637547+05:00",
+    "UpdatedAt": "2026-12-12T09:56:47.3637571+05:00"
+  },
+  {
+    "BookId": "db9dd558-434d-47c2-ab08-d2d0e3e73687",
+    "Title": "Atomic Habits",
+    "Author": "Someone2",
+    "Year": 2005,
+    "Price": 30000,
+    "CreatedAt": "2026-12-12T09:57:12.606517+05:00",
+    "UpdatedAt": "2026-12-12T09:59:28.1210635+05:00"
+  }
+]
